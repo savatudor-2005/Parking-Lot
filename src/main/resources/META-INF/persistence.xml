@@ -8,6 +8,7 @@
         <class>com.example.parkinglot.entities.User</class>
         <class>com.example.parkinglot.entities.Car</class>
         <class>com.example.parkinglot.entities.UserGroup</class>
+        <class>com.example.parkinglot.entities.CarPhoto</class>
         <properties>
             <property name="jakarta.persistence.schema-generation.database.action" value="create-or-extend-tables"/>
         </properties>
